@@ -97,11 +97,34 @@ I continuously explore new technologies and tools to deliver better solutions an
 
 ## 🖼️ Featured Work
 
-Check out my latest projects on my portfolio:
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://abdur.me"><img src="1_abdur_1.jpg" alt="My Portfolio"></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://effieshomemade.com"><img src="6_Ecommerce_Website.jpg" alt="Ecommerce Website"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://cube57.com"><img src="5_cube.jpg" alt="Cube 57 Boutique, Shopify Store"></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://academiekindertandheelkunde.nl"><img src="4_academie.jpg" alt="Academie voor Kindertandheelkunde, Custom Course Website"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://nscfchess.org"><img src="2_chess.jpg" alt="National Scholastic Chess Foundation, WordPress Website"></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://mobilalimitless.com"><img src="3_limitless.jpg" alt="Limitless by Hedeșiu, Wix Website"></a>
+    </td>
+  </tr>
+</table>
 
-👉 **[abdur.me](https://abdur.me)**
-
-I also share design and development projects on [Behance](https://www.behance.net/freelancerabdur).
+👉 See all projects on [Behance](https://www.behance.net/freelancerabdur)
 
 ---
 
