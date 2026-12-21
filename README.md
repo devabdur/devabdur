@@ -103,7 +103,7 @@ I continuously explore new technologies and tools to deliver better solutions an
       <a href="https://abdur.me"><img src="1_abdur.jpg" alt="My Portfolio"></a>
     </td>
     <td width="50%" align="center">
-      <a href="https://effieshomemade.com"><img src="6_Ecommerce Website.jpg" alt="Ecommerce Website"></a>
+      <a href="https://effieshomemade.com"><img src="6_Ecommerce_Website_1.jpg" alt="Ecommerce Website"></a>
     </td>
   </tr>
   <tr>
