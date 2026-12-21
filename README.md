@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Abdur Rahman 👋</h1>
 
-<h3 align="center">Web Designer | WordPress Expert | PHP & Laravel Developer</h3>
+<h3 align="center">Web Developer & Digital Solutions Specialist</h3>
 
 <p align="center">
   Helping businesses grow with fast, responsive websites, online stores and smart digital solutions.
